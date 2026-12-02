@@ -1,0 +1,8 @@
+{
+  "updated_at": "2026-12-02 16:01:40 +08:00",
+  "total_unique_ips": 10996,
+  "endlessh_unique_ips": 8557,
+  "fail2ban_unique_ips": 2488,
+  "endlessh_total_attempts": 44687,
+  "endlessh_trapped_hours": 1429.7
+}
