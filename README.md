@@ -9,12 +9,12 @@ The data comes from an [endlessh SSH tarpit](https://github.com/skeeto/endlessh)
 <!-- STATS_START -->
 | Metric | Value |
 | --- | ---: |
-| Total unique IPs | 11,271 |
-| endlessh IPs | 8,826 |
+| Total unique IPs | 11,291 |
+| endlessh IPs | 8,846 |
 | Fail2ban IPs | 2,494 |
-| Total attempts (endlessh) | 46,222 |
-| Total trapped hours (endlessh) | 1,455 |
-| Updated at | 2026-12-11 05:10:04 +08:00 |
+| Total attempts (endlessh) | 46,316 |
+| Total trapped hours (endlessh) | 1,456.2 |
+| Updated at | 2026-12-12 05:10:04 +08:00 |
 <!-- STATS_END -->
 
 Statistics are read from [`stats.json`](stats.json). Attempts and trapped hours are endlessh measurements; Fail2ban attempt totals are not included in the supplied data.
